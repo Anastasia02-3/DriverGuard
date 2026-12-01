@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7
+matplotlib>=3.7     # графіки для tools/evaluate.py
+scipy>=1.10         # спектральний аналіз (метод Велча)

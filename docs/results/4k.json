@@ -1,0 +1,70 @@
+[
+  {
+    "scale": 1.0,
+    "interocular_px_in_4k": 1011.8,
+    "frames": 40,
+    "A": {
+      "detect_pct": 100.0,
+      "corr": 0.742,
+      "rmse": 0.0201,
+      "ms": 22.2
+    },
+    "B": {
+      "detect_pct": 100.0,
+      "corr": 0.742,
+      "rmse": 0.0201,
+      "ms": 22.0
+    }
+  },
+  {
+    "scale": 0.5,
+    "interocular_px_in_4k": 504.7,
+    "frames": 40,
+    "A": {
+      "detect_pct": 100.0,
+      "corr": 0.484,
+      "rmse": 0.0263,
+      "ms": 21.1
+    },
+    "B": {
+      "detect_pct": 100.0,
+      "corr": 0.484,
+      "rmse": 0.0263,
+      "ms": 20.9
+    }
+  },
+  {
+    "scale": 0.25,
+    "interocular_px_in_4k": 241.1,
+    "frames": 40,
+    "A": {
+      "detect_pct": 0.0,
+      "corr": NaN,
+      "rmse": NaN,
+      "ms": 11.2
+    },
+    "B": {
+      "detect_pct": 100.0,
+      "corr": 0.452,
+      "rmse": 0.0268,
+      "ms": 31.1
+    }
+  },
+  {
+    "scale": 0.125,
+    "interocular_px_in_4k": 121.9,
+    "frames": 40,
+    "A": {
+      "detect_pct": 0.0,
+      "corr": NaN,
+      "rmse": NaN,
+      "ms": 8.9
+    },
+    "B": {
+      "detect_pct": 92.5,
+      "corr": 0.69,
+      "rmse": 0.0223,
+      "ms": 21.7
+    }
+  }
+]

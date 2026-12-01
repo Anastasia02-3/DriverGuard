@@ -1,0 +1,22 @@
+__pycache__/
+.pytest_cache/
+.venv/
+sessions/
+logs/
+videos/
+docs/results/real_videos/_sessions/
+
+# локальні дані водія і модель (завантажує setup_windows.bat)
+profiles/
+models/
+*.task
+
+# файли курсової і допоміжні папки, яких не має бути на GitHub
+Курсова робота/
+DriverGuard_GitHub/
+github_upload.bat
+
+# налаштування редактора і неперевірене розгортання на Raspberry Pi
+.vscode/
+deploy/
+run_headless.bat

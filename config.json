@@ -1,0 +1,116 @@
+{
+  "camera": {
+    "source": "auto",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "mirror": false,
+    "loop_file": false,
+    "realtime_file": true
+  },
+  "processing": {
+    "process_width": 640,
+    "enhance": "auto",
+    "num_faces": 1,
+    "min_detection_conf": 0.5,
+    "min_presence_conf": 0.5,
+    "min_tracking_conf": 0.5,
+    "min_iod_px": 28.0,
+    "roi_enable": true,
+    "roi_min_width": 1900,
+    "roi_side": 640,
+    "roi_margin": 2.3,
+    "roi_max_scale": 2.2,
+    "roi_search": true,
+    "profile": "balanced"
+  },
+  "thresholds": {
+    "blink_enter": 0.5,
+    "blink_exit": 0.65,
+    "closed_p80": 0.2,
+    "closed_p70": 0.3,
+    "perclos_window_s": 60.0,
+    "perclos_drowsy": 0.15,
+    "perclos_floor": 0.03,
+    "long_blink_s": 0.4,
+    "warn_closure_s": 0.5,
+    "microsleep_s": 0.7,
+    "sleep_s": 2.0,
+    "min_blink_s": 0.04,
+    "yawn_mar_abs": 0.5,
+    "yawn_mar_delta": 0.38,
+    "yawn_exit_ratio": 0.7,
+    "yawn_min_s": 1.5,
+    "yawn_cooldown_s": 4.0,
+    "nod_down_deg": 12.0,
+    "nod_min_s": 0.35,
+    "head_down_s": 3.0,
+    "look_away_deg": 35.0,
+    "look_away_s": 3.0,
+    "face_lost_warn_s": 3.0,
+    "face_lost_alarm_s": 6.0,
+    "blink_rate_default": 17.0
+  },
+  "fusion": {
+    "w_perclos": 0.3,
+    "w_blink": 0.2,
+    "w_micro": 0.2,
+    "w_yawn": 0.1,
+    "w_nod": 0.12,
+    "w_rate": 0.08,
+    "stage_up": [
+      25.0,
+      43.0,
+      70.0
+    ],
+    "stage_down": [
+      19.0,
+      36.0,
+      60.0
+    ],
+    "tau_up_s": 4.0,
+    "tau_down_s": 25.0,
+    "break_after_min": 120.0
+  },
+  "calibration": {
+    "duration_s": 10.0,
+    "min_valid_ratio": 0.6,
+    "auto_start": true,
+    "adapt": true,
+    "profile_name": "default",
+    "default_ear_open": 0.28,
+    "default_ear_floor": 0.04
+  },
+  "alerts": {
+    "sound": true
+  },
+  "speed": {
+    "source": "none",
+    "max_valid_age_s": 3.0,
+    "limit_kmh": 0.0,
+    "flow_scale": 0.12,
+    "unit": "kmh"
+  },
+  "ui": {
+    "lang": "uk",
+    "window_w": 1280,
+    "window_h": 720,
+    "fullscreen": false,
+    "auto_size": true,
+    "show_mesh": true,
+    "theme": "rose",
+    "font_path": "",
+    "window_title": "DriverGuard"
+  },
+  "output": {
+    "headless": false,
+    "stream_port": 0,
+    "stream_host": "0.0.0.0",
+    "udp_status": "",
+    "gpio_buzzer": -1,
+    "record_dir": "sessions",
+    "record_video": false,
+    "snapshot_on_event": true,
+    "log_csv": true
+  }
+}

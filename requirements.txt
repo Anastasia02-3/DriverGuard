@@ -1,0 +1,6 @@
+# DriverGuard - залежності (Python 3.10-3.12 рекомендовано; перевірено також на 3.13)
+opencv-python>=4.8
+mediapipe>=0.10.14
+numpy>=1.24
+Pillow>=10.0
+pyserial>=3.5        # GPS / OBD-II через COM-порт (необов'язково)

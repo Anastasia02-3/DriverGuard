@@ -1,0 +1,203 @@
+{
+  "fps": [
+    10,
+    15,
+    20,
+    30
+  ],
+  "profiles": [
+    "european",
+    "narrow_eyes",
+    "wide_eyes",
+    "glasses",
+    "low_light",
+    "slow_blinker"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": {
+    "old": {
+      "10": {
+        "warn": {
+          "median": 1.1,
+          "min": 1.0,
+          "max": 1.1,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 1.1,
+          "min": 1.0,
+          "max": 1.1,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "15": {
+        "warn": {
+          "median": 1.067,
+          "min": 1.0,
+          "max": 1.067,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 1.067,
+          "min": 1.0,
+          "max": 1.067,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "20": {
+        "warn": {
+          "median": 1.05,
+          "min": 1.05,
+          "max": 1.05,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 1.05,
+          "min": 1.05,
+          "max": 1.05,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "30": {
+        "warn": {
+          "median": 1.033,
+          "min": 1.033,
+          "max": 1.033,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 1.033,
+          "min": 1.033,
+          "max": 1.033,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      }
+    },
+    "new": {
+      "10": {
+        "warn": {
+          "median": 0.6,
+          "min": 0.5,
+          "max": 0.6,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 0.8,
+          "min": 0.7,
+          "max": 0.8,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 0.4,
+          "min": 0.4,
+          "max": 0.4,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "15": {
+        "warn": {
+          "median": 0.533,
+          "min": 0.533,
+          "max": 0.6,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 0.733,
+          "min": 0.733,
+          "max": 0.8,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 0.333,
+          "min": 0.333,
+          "max": 0.333,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "20": {
+        "warn": {
+          "median": 0.55,
+          "min": 0.55,
+          "max": 0.55,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 0.75,
+          "min": 0.75,
+          "max": 0.75,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 0.35,
+          "min": 0.35,
+          "max": 0.35,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      },
+      "30": {
+        "warn": {
+          "median": 0.533,
+          "min": 0.533,
+          "max": 0.533,
+          "missed": 0
+        },
+        "alarm": {
+          "median": 0.733,
+          "min": 0.733,
+          "max": 0.733,
+          "missed": 0
+        },
+        "head_drop": {
+          "median": 0.333,
+          "min": 0.333,
+          "max": 0.333,
+          "missed": 0
+        },
+        "false_alarms": 0,
+        "normal_blinks_tested": 126
+      }
+    }
+  }
+}
